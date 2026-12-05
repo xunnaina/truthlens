@@ -1,0 +1,4 @@
+model,name,accuracy,precision,recall,f1,roc_auc,train_accuracy
+lr,TF-IDF + Logistic Regression (primary),0.9598,0.9699,0.9561,0.9629,0.9925,0.9993
+svm,TF-IDF + Linear SVM,0.9612,0.9712,0.9575,0.9643,0.9925,0.9945
+nb,TF-IDF + Multinomial Naive Bayes,0.8943,0.9134,0.8911,0.9021,0.9584,0.9053

@@ -1,0 +1,32 @@
+[
+  {
+    "model": "lr",
+    "name": "TF-IDF + Logistic Regression (primary)",
+    "accuracy": 0.9598,
+    "precision": 0.9699,
+    "recall": 0.9561,
+    "f1": 0.9629,
+    "roc_auc": 0.9925,
+    "train_accuracy": 0.9993
+  },
+  {
+    "model": "svm",
+    "name": "TF-IDF + Linear SVM",
+    "accuracy": 0.9612,
+    "precision": 0.9712,
+    "recall": 0.9575,
+    "f1": 0.9643,
+    "roc_auc": 0.9925,
+    "train_accuracy": 0.9945
+  },
+  {
+    "model": "nb",
+    "name": "TF-IDF + Multinomial Naive Bayes",
+    "accuracy": 0.8943,
+    "precision": 0.9134,
+    "recall": 0.8911,
+    "f1": 0.9021,
+    "roc_auc": 0.9584,
+    "train_accuracy": 0.9053
+  }
+]

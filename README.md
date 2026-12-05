@@ -65,6 +65,17 @@ python -m src.build_report         # 6. report/TruthLens_Report.md with real num
 streamlit run app/streamlit_app.py # 7. the app
 ```
 
+## Train in Kaggle
+Use [`notebooks/TruthLens_Kaggle_Training.ipynb`](./notebooks/TruthLens_Kaggle_Training.ipynb) when you need to train in Kaggle.
+Attach WELFake_Dataset.csv as a Kaggle input and enable Internet so the notebook can fetch this repository and install
+the app's pinned scikit-learn version. Run all cells, then download `truthlens_kaggle_artifacts.zip` from the notebook
+outputs. Extract the model and model card into `models/` in this project; they are required for app inference.
+
+The trained primary model is available at `models/pipeline_lr.joblib`, with its training details in
+`models/model_card.json`. Its held-out test accuracy is 95.98% and F1 is 0.9629; see `results/metrics.csv`
+for the comparison models and additional metrics. Keep scikit-learn at the pinned version (`1.6.1`) when loading
+the saved model.
+
 ## Troubleshooting
 | Problem | Fix |
 |---|---|

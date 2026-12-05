@@ -1,0 +1,110 @@
+{
+  "trained_at": "2026-12-05T12:44:42",
+  "python": "3.13.18",
+  "sklearn": "1.6.1",
+  "n_train": 44550,
+  "n_val": 9547,
+  "vocab_size": 50000,
+  "tfidf_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 50000,
+    "min_df": 3,
+    "max_df": 0.9,
+    "sublinear_tf": true,
+    "stop_words": "english",
+    "strip_accents": "unicode"
+  },
+  "label_coding": {
+    "1": "misleading (fake)",
+    "0": "genuine (real)"
+  },
+  "primary_model": "lr",
+  "models": {
+    "lr": {
+      "name": "TF-IDF + Logistic Regression (primary)",
+      "tuned_param": "C",
+      "best_value": 20,
+      "best_val_f1": 0.96445,
+      "tuning_log": [
+        {
+          "C": 0.5,
+          "val_f1": 0.95122
+        },
+        {
+          "C": 1,
+          "val_f1": 0.95521
+        },
+        {
+          "C": 2,
+          "val_f1": 0.95975
+        },
+        {
+          "C": 5,
+          "val_f1": 0.96277
+        },
+        {
+          "C": 10,
+          "val_f1": 0.96394
+        },
+        {
+          "C": 20,
+          "val_f1": 0.96445
+        }
+      ],
+      "file": "pipeline_lr.joblib"
+    },
+    "svm": {
+      "name": "TF-IDF + Linear SVM",
+      "tuned_param": "C",
+      "best_value": 0.5,
+      "best_val_f1": 0.96442,
+      "tuning_log": [
+        {
+          "C": 0.05,
+          "val_f1": 0.95284
+        },
+        {
+          "C": 0.1,
+          "val_f1": 0.95732
+        },
+        {
+          "C": 0.5,
+          "val_f1": 0.96442
+        },
+        {
+          "C": 1,
+          "val_f1": 0.96438
+        }
+      ],
+      "file": "pipeline_svm.joblib"
+    },
+    "nb": {
+      "name": "TF-IDF + Multinomial Naive Bayes",
+      "tuned_param": "alpha",
+      "best_value": 0.05,
+      "best_val_f1": 0.90657,
+      "tuning_log": [
+        {
+          "alpha": 0.05,
+          "val_f1": 0.90657
+        },
+        {
+          "alpha": 0.1,
+          "val_f1": 0.90509
+        },
+        {
+          "alpha": 0.3,
+          "val_f1": 0.90075
+        },
+        {
+          "alpha": 1.0,
+          "val_f1": 0.89733
+        }
+      ],
+      "file": "pipeline_nb.joblib"
+    }
+  }
+}
