@@ -1,0 +1,17 @@
+# raw/processed data are large and are never committed
+data/raw/*
+data/processed/*
+!data/raw/README.md
+!data/processed/.gitkeep
+
+# the two comparison models are only needed for evaluation (the app uses LR only)
+models/pipeline_svm.joblib
+models/pipeline_nb.joblib
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+*.zip
