@@ -48,6 +48,7 @@ git push -u origin main
 | Symptom | Fix |
 |---|---|
 | `Trained model not found` | `models/pipeline_lr.joblib` wasn't committed (check `.gitignore`, `git add -f models/pipeline_lr.joblib`) |
+| `ModuleNotFoundError: joblib` | Confirm Streamlit is deploying the latest `main` branch with the root `requirements.txt`, then use **Manage app → Reboot** to rebuild dependencies |
 | `InconsistentVersionWarning` / unpickle error | retrain with the pinned sklearn version and push the new model |
 | `ModuleNotFoundError: src` | main file path must be `app/streamlit_app.py` from the repo root |
 | Build fails on a package | remove the version pin of that package, keep `scikit-learn==1.6.1` |
